@@ -17,9 +17,12 @@ print(type(var_decimal_redondeada), "redondeo:" + str(round(var_decimal_redondea
 
 #Haz un programa que lea dos números por pantalla e imprima su diferencia en valor absoluto.
 #Input: 14 37
-#Output: Diferencia entre 14.0 y 37.0 es 23.0
+#Output: Diferencia entre 14.0 y 37.0 es 23.0 
 
 var_abs_1 = float(input("Numero 1:"))
 var_abs_2 = float(input("Numero 2:"))
 diferencia_valor = abs(var_abs_1 - var_abs_2)    
 print("Diferencia entre {} y {} es {}".format(var_abs_1,var_abs_2,diferencia_valor))
+
+
+#agrego una linea solo para hacer una modificacion
